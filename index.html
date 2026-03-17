@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Pro - Sound, perfected.</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="scripts/script.js" defer></script>
+</head>
+<body>
+
+    <nav class="global-nav">
+        <div class="nav-content">
+            <div class="logo">
+    <svg width="366" height="497" viewBox="0 0 366 497" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.00001 52.8118V496.337L86.5 421.773V162.172L1.00001 52.8118Z" fill="#333333"/>
+<path d="M122.5 212L277.338 352.631L276.5 70L365.5 1.07288e-06V497L122.5 329L122.5 212Z" fill="#FF6100"/>
+<path d="M0 0H89L244.5 171.645V275L150.605 193.307L0 0Z" fill="#FF6100"/>
+</svg>
+
+</div>
+            <div class="nav-links">
+                <a href="#">Store</a>
+                <a href="#">Mac</a>
+                <a href="#">iPad</a>
+                <a href="#">iPhone</a>
+                <a href="#">Aura</a>
+                <a href="#">Support</a>
+            </div>
+        </div>
+    </nav>
+
+    <nav class="local-nav">
+        <div class="nav-content">
+            <a href="#" class="product-name">Aura Pro</a>
+            <div class="local-actions">
+                <a href="#top" class="link-overview">Overview</a>
+                <a href="#tech-specs" class="link-tech">Tech Specs</a>
+                <a href="#" class="btn-buy" id="btn-buy">Buy</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="top">
+        <div class="hero-text">
+            <h1 class="reveal">Aura Pro</h1>
+            <h2 class="reveal delay-1">Absolute immersion.</h2>
+            <p class="reveal delay-2">Pro-level Active Noise Cancellation.<br>Spatial Audio. Up to 30 hours of listening time.</p>
+        </div>
+        
+        <div class="hero-visualization reveal delay-3">
+            <img src="images/headphones.png" alt="Aura Pro Headphones" class="hero-product-img">
+        </div>
+    </header>
+
+    <section class="statement-section">
+        <div class="statement-container">
+            <h3 class="reveal">Hear the unheard.</h3>
+            <p class="reveal">Custom-built drivers deliver high-fidelity audio with ultra-low distortion across the entire audible frequency range. Every note is crystal clear.</p>
+        </div>
+    </section>
+
+    <section class="light-section" id="design-section">
+        <div class="statement-container">
+            <h3 class="reveal" style="color: #1d1d1f;">Designed to disappear.</h3>
+            <p class="reveal" style="color: #515154;">Aura Pro fits seamlessly into your life. The ultra-lightweight aerospace-grade aluminum frame feels like nothing at all.</p>
+        </div>
+    </section>
+    
+    <section class="bento-section" id="tech-specs">
+        <div class="statement-container" style="margin-bottom: 60px; padding: 0 20px;">
+            <h3 class="reveal" style="font-size: 48px;">Features that sound like magic.</h3>
+        </div>
+
+        <div class="bento-grid">
+            <div class="bento-card card-large reveal">
+                <div class="ambient-mesh"></div> <div class="card-content">
+                    <h4>Computational Audio.</h4>
+                    <p>A custom-designed H2 chip delivers advanced audio processing, adapting to your fit in real time.</p>
+                </div>
+            </div>
+
+            <div class="bento-card card-small reveal delay-1">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--text-main)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 20px;">
+                    <rect x="2" y="7" width="16" height="10" rx="2" ry="2"></rect>
+                    <line x1="22" y1="11" x2="22" y2="13"></line>
+                    <line x1="6" y1="11" x2="6" y2="11"></line>
+                    <line x1="10" y1="11" x2="10" y2="11"></line>
+                    <line x1="14" y1="11" x2="14" y2="11"></line>
+                </svg>
+                <div class="card-content">
+                    <h4>Up to 30h</h4>
+                    <p>Listening time with ANC enabled.</p>
+                </div>
+            </div>
+
+            <div class="bento-card card-small reveal delay-2">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom: 20px;">
+                    <path d="M12 2a10 10 0 0 0-10 10c0 5.523 4.477 10 10 10s10-4.477 10-10A10 10 0 0 0 12 2Z"></path>
+                    <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"></path>
+                    <path d="M12 12v.01"></path>
+                </svg>
+                <div class="card-content">
+                    <h4>Spatial Audio</h4>
+                    <p>Personalized sound that surrounds you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="apple-footer">
+        <p>1. Testing conducted by Aura in August 2026 using preproduction Aura Pro units and software.</p>
+        <div class="footer-divider"></div>
+        <p>&copy; 2026 Aura Inc. All rights reserved.</p>
+    </footer>
+    <div class="modal-overlay" id="buy-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-modal">✕</button>
+            <h2 style="color: #fff;">Aura Pro</h2>
+            <p class="price">$549</p>
+            <p style="color: var(--text-muted); margin-bottom: 25px;">Includes free engraving and 6 free months of Apple Music.</p>
+            <button class="btn-primary">Add to Bag</button>
+        </div>
+    </div>
+
+</body>
+</html>
